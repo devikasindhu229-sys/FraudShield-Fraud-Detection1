@@ -81,4 +81,25 @@ FraudShield/
 ```
 
 ## Model notes
-The training script uses a stratified holdout split and class-weighted models. Fraud detection is usually highly imbalanced, so accuracy is not the primary metric. Review recall, precision, F1, average precision and the confusion matrix. The default threshold is 0.50 and should be tuned to business costs before any real use.
+The training script uses a stratified holdout split and class-weighted models. Fraud detection is usually highly imbalanced, so accuracy is not the primary metric. Review recall, precision, F1, average precision and the confusion matrix. The default threshold is 0.50 and should be tuned to business costs before any real use.🔮 Future Enhancements
+
+Integration with a suitable real-world anonymized transaction dataset.
+
+Advanced anomaly detection techniques.
+
+Improved fraud-risk threshold optimization.
+
+Time-based model validation.
+
+Real-time transaction monitoring.
+
+User authentication and role-based dashboard access.
+
+Model performance monitoring.
+👩‍💻 Author
+
+Devika S.
+
+B.Tech Computer Science and Engineering
+
+GitHub: devikasindhu229-sys
